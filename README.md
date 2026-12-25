@@ -4,6 +4,10 @@
 
 This is the web prototype: React, TypeScript, Vite and Tailwind. The Android build is [here](https://github.com/vishnusng2026-lab/laksh-android).
 
+**Live demo:** https://vishnusng2026-lab.github.io/laksh/
+
+![The call screen](docs/call-screen.png)
+
 ## Why a call
 
 The notification shade is where intentions go to die. A ringing phone is the one interruption people still answer, so the reminder borrows the interface everyone already responds to: a call you can answer or decline.
